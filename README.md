@@ -20,7 +20,7 @@ My focus is turning application code into **repeatable, secure, and observable d
 | --- | --- |
 | **OS & Scripting** | Linux • Bash • Python |
 | **Containers** | Docker • Docker Compose |
-| **Orchestration** | Kubernetes • Helm • Traefik |
+| **Orchestration** | Kubernetes • Traefik |
 | **CI/CD** | Jenkins • GitHub Actions |
 | **Cloud & IaC** | AWS • Terraform • Civo |
 | **Observability** | Prometheus • Grafana |
@@ -30,6 +30,13 @@ My focus is turning application code into **repeatable, secure, and observable d
 ---
 
 ## 🚀 Featured Projects
+
+### 🏗️ FullCycle DevOps
+Terraform-managed AWS foundation and a containerized Notes application. EKS deployment and CI/CD are in progress.
+
+**Terraform • AWS EKS • RDS • Docker Compose • Spring Boot • React**
+
+→ [View project](https://github.com/n00shy/FullCycle-DevOps)
 
 ### ☁️ CloudOps Dashboard
 A cloud-native full-stack application deployed on Kubernetes.
@@ -46,14 +53,14 @@ A Jenkins-based container delivery workflow integrating GitHub, Docker, image pu
 → [View project](https://github.com/n00shy/jenkins-pipline-with-docker-compose)
 
 ### ☸️ Kubernetes Pipeline
-Hands-on Kubernetes delivery work covering deployments, services, configuration, storage, ingress, and rollout strategies.
+A Jenkins pipeline that builds images and updates Kubernetes Deployments and checks their rollout.
 
-**Kubernetes • Docker • CI/CD • YAML • Traefik**
+**Kubernetes • Docker • Jenkins • YAML**
 
 → [View project](https://github.com/n00shy/k8s-pipline)
 
 ### 📊 DevOps Monitoring
-Containerized monitoring stack using Prometheus and Grafana for application and infrastructure visibility.
+Containerized monitoring stack using Prometheus, Grafana and Node Exporter for host metrics.
 
 **Docker • Nginx • Prometheus • Grafana**
 
@@ -84,6 +91,7 @@ I am continuously turning labs and learning exercises into documented, reproduci
 
 - **B.Sc. Computer Engineering** — Alzaiem Alazhari University
 - **Linux Foundation training** — KODEKLOUD
+- **LPIC-1 course** completed (exam not taken)
 - **AWS Solutions Architect Professional Certificate Program** — Manara / AWS
 - **CCNA studies** — Networking fundamentals and infrastructure
 
