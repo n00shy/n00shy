@@ -50,7 +50,7 @@ A Jenkins-based container delivery workflow integrating GitHub, Docker, image pu
 
 **Jenkins • Docker • GitHub • Trivy • Gitleaks**
 
-→ [View project](https://github.com/n00shy/jenkins-pipline-with-docker-compose)
+→ [View project](https://github.com/n00shy/FlowOps)
 
 ### ☸️ Kubernetes Pipeline
 A Jenkins pipeline that builds images and updates Kubernetes Deployments and checks their rollout.
